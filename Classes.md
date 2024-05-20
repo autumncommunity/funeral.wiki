@@ -13,7 +13,7 @@ For example we will be create "Human" class in **lua/class/human.lua**
 Paste this code (base of class):
 ```lua
 local class = {}
-class.name = "Human" // Name of class' table in lua global table
+class.name = "Human" -- Name of class' table in lua global table
 
 function class:new(name)
   self.name = name
@@ -27,12 +27,12 @@ This system is familar to panel's define in Garry's Mod.
 
 ```lua
 local new_human = Human:new("John")
-print(new_human) // output: [object Human]
+print(new_human) -- output: [object Human]
 ```
 
 And we can get class metatable.
 ```lua
-print(new_human:GetClass()) // output: [class Human]
+print(new_human:GetClass()) -- output: [class Human]
 ```
 
 It's awesome, right?
