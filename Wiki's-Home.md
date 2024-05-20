@@ -1,4 +1,4 @@
-Welcome to the ``funeral`` wiki!
+Welcome to the ``funeral`` wiki!\
 Glad to see you!
 
 # Table of contents
