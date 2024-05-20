@@ -2,4 +2,4 @@ Welcome to the ``funeral`` wiki!\
 Glad to see you!
 
 # Table of contents
-1. [Classes](classes.md)
+1. [Classes](Classes)
