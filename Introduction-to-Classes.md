@@ -58,8 +58,10 @@ Now everything in this table will be static
 Example of static variable:
 
 ```lua
+-- static variable
 class.static.HumanCount = 0;
 
+-- on creating a new object of class Human adds one to static variable
 function class:new()
   class.static.HumanCount = class.static.HumanCount+1
 end
@@ -72,9 +74,13 @@ function class.static.GetHumanCount()
    return class.static.HumanCount
 end
 
+print(Human.GetHumanCount()) -- output: => 0
+
 -- or it could be this:
 
 function class.static:GetHumanCount()
    return self.HumanCount
 end
+
+print(Human:GetHumanCount()) -- output: => 0
 ```
