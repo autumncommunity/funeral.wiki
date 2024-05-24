@@ -1,5 +1,5 @@
-Welcome to the ``funeral`` wiki!\
+Welcome to the ``Funeral`` wiki!\
 Glad to see you!
 
 # Table of contents
-1. [Classes](Classes)
+1. [Introduction to Classes](Classes)
