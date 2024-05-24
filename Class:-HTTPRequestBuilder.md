@@ -37,3 +37,10 @@ req:SetHeader("Accept", MIME_TYPES.JSON)
 ``@description`` Sets callback of request
 
 ``@argument`` Callback (function with arguments: object [HTTPResponse](Class%3A-HTTPResponse)) - Function, that calls when we got response of server
+
+Example
+```lua
+req:SetCallback(function(res)
+  dump("res", res)
+end)
+```
