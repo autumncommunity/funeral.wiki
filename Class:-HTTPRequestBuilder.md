@@ -5,9 +5,33 @@ It simplifies sending HTTP requests, makes it easier to understand.
 
 ## new *(constructor)*
 ``@argument`` URL (string) - The URL link that will be used to send the request.\
-``@argument`` Method (enum) - The method through which the request will be sent.
+``@argument`` Method (enum ``METHODS``) - The method through which the request will be sent.
 
 Example
 ```lua
 local req = HTTPRequestBuilder:new("https://google.com", METHODS.GET)
 ```
+
+# SetContentType
+``@description`` Sets content type of request
+
+``@argument`` Type (enum ``MIME_TYPES``) - MIME type of content
+
+Example
+```lua
+req:SetContentType(MIME_TYPES.JSON)
+```
+
+# SetHeader
+``@description`` Sets header value of request
+
+``@argument`` HeaderName (string) - Name of header
+``@argument`` HeaderValue (string) - Value of header
+
+Example
+```lua
+req:SetHeader("Accept", MIME_TYPES.JSON)
+```
+
+# SetCallback
+``@description`` Sets callback of request
