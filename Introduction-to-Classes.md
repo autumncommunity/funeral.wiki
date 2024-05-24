@@ -36,3 +36,45 @@ print(new_human:GetClass()) -- output: [class Human]
 ```
 
 It's awesome, right?
+
+# Static methods
+
+Most object-oriented programming languages support Static methods.
+
+Static method is a static method, i.e. a method that can be called without creating a new object,\
+this method is not associated with any object, but with a class.\
+That is, static method is a method that does not interact with the object in any way.
+
+Okay, let's look at an example of how we can create static methods.\
+We'll take the already existing “Human” class we made above.
+
+Let's create a table for static methods and variables.
+```lua
+class.static = {}
+```
+
+Now everything in this table will be static
+
+Example of static variable:
+
+```lua
+class.static.HumanCount = 0;
+
+function class:new()
+  class.static.HumanCount = class.static.HumanCount+1
+end
+```
+
+Example of static method:
+
+```lua
+function class.static.GetHumanCount()
+   return class.static.HumanCount
+end
+
+-- or it could be this:
+
+function class.static:GetHumanCount()
+   return self.HumanCount
+end
+```
