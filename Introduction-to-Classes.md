@@ -6,10 +6,10 @@ This system is abstraction over metatables.\
 But let me better tell you how to work with it.
 
 # How to create yourown class.
-Funeral is loading all lua files, that places in **lua/class** folder.
-So, first that you need to do - create **.lua** file in **lua/class**.
+Funeral is loading all lua files, that places in **lua/classes/client**, **lua/classes/shared** and **lua/classes/server** folder.
+So, first that you need to do - create **.lua** file in **lua/classes/(state: client, shared, server)**.
 
-For example we will be create "Human" class in **lua/class/human.lua**
+For example we will be create "Human" class in **lua/classes/shared/human.lua**
 Paste this code (base of class):
 ```lua
 local class = {}
