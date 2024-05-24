@@ -36,4 +36,4 @@ req:SetHeader("Accept", MIME_TYPES.JSON)
 ## SetCallback
 ``@description`` Sets callback of request
 
-``@argument`` Callback (function([HTTPResponse](class-httpresponse)) ) - Function, that calls when we got response of server
+``@argument`` Callback (function([HTTPResponse](Class%3A-HTTPResponse)) ) - Function, that calls when we got response of server
