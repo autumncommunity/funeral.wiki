@@ -35,3 +35,5 @@ req:SetHeader("Accept", MIME_TYPES.JSON)
 
 ## SetCallback
 ``@description`` Sets callback of request
+
+``@argument`` Callback (function([HTTPResponse](Home)) ) - Function, that calls when we got response of server
