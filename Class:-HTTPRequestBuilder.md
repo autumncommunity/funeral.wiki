@@ -44,3 +44,15 @@ req:SetCallback(function(res)
   dump("res", res)
 end)
 ```
+
+## SetBody
+``@description`` Sets body of request
+
+``@argument`` Body (any) - Body
+
+Example
+```lua
+req:SetBody({
+   example_key: "Hello, world!"
+}) -- It will be converted to a string when sent
+```
