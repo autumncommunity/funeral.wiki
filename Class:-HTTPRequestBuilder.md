@@ -12,7 +12,7 @@ Example
 local req = HTTPRequestBuilder:new("https://google.com", METHODS.GET)
 ```
 
-## SetContentType
+## SetContentType?
 ``@description`` Sets content type of request
 
 ``@argument`` Type (enum ``MIME_TYPES``) - MIME type of content
@@ -22,7 +22,7 @@ Example
 req:SetContentType(MIME_TYPES.JSON)
 ```
 
-## SetHeader
+## SetHeader?
 ``@description`` Sets header value of request
 
 ``@argument`` HeaderName (string) - Name of header
@@ -45,7 +45,7 @@ req:SetCallback(function(res)
 end)
 ```
 
-## SetBody
+## SetBody?
 ``@description`` Sets body of request
 
 ``@argument`` Body (any) - Body
@@ -55,4 +55,29 @@ Example
 req:SetBody({
    example_key: "Hello, world!"
 }) -- It will be converted to a string when sent
+```
+
+## SetHTTP?
+``@description`` Sets function, that will be send HTTP request
+``@default`` [HTTP](https://wiki.facepunch.com/gmod/Global.HTTP)
+
+``@argument`` HTTPFunction (function) - function, that will be send HTTP request
+
+Example
+```lua
+require("chttp") -- https://github.com/timschumi/gmod-chttp
+
+req:SetHTTP(CHTTP)
+```
+
+## Send
+``@description`` Sends HTTP request
+
+Example
+```lua
+HTTPRequestBuilder:new("https://google.com/", METHODS.GET)
+     :SetCallback(function(res)
+         dump("response", res)
+     end)
+     :Send()
 ```
