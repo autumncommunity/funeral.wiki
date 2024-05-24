@@ -7,7 +7,7 @@ Glad to see you!
 * [Class: HTTPResponse](Class%3A-HTTPResponse)
 
 # Other
-Yo
+Yo\
 Join us in the discord!\
 <a href="https://discord.gg/HspPfVkHGh">
   <img src="https://discordapp.com/api/guilds/1161025351099625625/widget.png?style=banner3">
