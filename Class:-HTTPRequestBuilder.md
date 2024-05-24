@@ -12,7 +12,7 @@ Example
 local req = HTTPRequestBuilder:new("https://google.com", METHODS.GET)
 ```
 
-# SetContentType
+## SetContentType
 ``@description`` Sets content type of request
 
 ``@argument`` Type (enum ``MIME_TYPES``) - MIME type of content
@@ -22,7 +22,7 @@ Example
 req:SetContentType(MIME_TYPES.JSON)
 ```
 
-# SetHeader
+## SetHeader
 ``@description`` Sets header value of request
 
 ``@argument`` HeaderName (string) - Name of header
@@ -33,5 +33,5 @@ Example
 req:SetHeader("Accept", MIME_TYPES.JSON)
 ```
 
-# SetCallback
+## SetCallback
 ``@description`` Sets callback of request
