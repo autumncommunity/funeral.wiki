@@ -51,5 +51,13 @@ webui_panel:Open()
 ``@argument`` VariableName (string) - name of variable in JavaScript
 ``@argument`` Table (table) - table, that will be pushed in JavaScript
 
+Example
+```lua
+webui_panel:PushTable("example", {
+     a = 4,
+     is_funeral_the_best = true
+})
+```
+
 # Close
 ``@description`` Closes/hides WebUI panel depending on the save_on_close parameter in the **new** constructor method
