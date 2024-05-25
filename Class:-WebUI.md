@@ -14,3 +14,5 @@ Example
 ```lua
 local webui_panel = WebUI:new("Scoreboard", "https://autumngmod.ru/webui/scoreboard")
 ```
+
+## *static* Prepare
